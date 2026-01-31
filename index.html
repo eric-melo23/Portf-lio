@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eric Almeida | Portfólio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav class="navegacao">
+        <ul class="menu">
+          <li><a href="#inicio" class="menu-link">Início</a></li>
+          <li><a href="#sobre" class="menu-link">Sobre</a></li>
+          <li><a href="#projetos" class="menu-link">Projetos</a></li>
+          <li><a href="#contatos" class="menu-link">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <main id="inicio" class="cabecalho">
+      <figure class="perfil">
+        <img
+          src="./img/1761062715327.jpg"
+          alt="Foto de Eric Almeida"
+          class="foto-perfil"
+        />
+        <figcaption>
+          <h1>Eric Almeida</h1>
+          <p>Desenvolvedor Front-End</p>
+        </figcaption>
+      </figure>
+    </main>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">Sobre Mim</h2>
+      <p class="sobre-paragrafo">
+        Desenvolvedor Front-End Júnior, com base sólida em HTML, CSS, JavaScript e React. Possuo experiência prática em projetos acadêmicos e pessoais, incluindo consumo de APIs e construção de interfaces responsivas e bem estruturadas. Tenho foco em código organizado, semântica correta e boa experiência do usuário, buscando minha primeira oportunidade profissional para evoluir na área.
+      </p>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="projetos">
+      <h2 class="projetos-titulo">Meus Projetos</h2>
+
+      <div class="projetos-caixa">
+        <!-- NU KENZIE -->
+        <a
+          href="https://nukenzie-melo-6cj84ysma-ericmelo23s-projects.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="projeto-link"
+        >
+          <article class="projetos-card">
+            <img
+              src="./img/Captura de tela de 2026-01-31 17-03-41.png"
+              alt="Projeto Nu Kenzie"
+              class="projetos-imagem"
+            />
+            <h3>Nu Kenzie</h3>
+            <p>
+              Aplicação front-end para controle financeiro com gerenciamento de
+              entradas e despesas e cálculo automático de saldo.
+            </p>
+          </article>
+        </a>
+
+        <!-- KENZIE HUB -->
+        <a
+          href="https://kenziehub-melo.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="projeto-link"
+        >
+          <article class="projetos-card">
+            <img
+              src="./img/Captura de tela de 2026-01-31 17-36-24.png"
+              alt="Projeto Kenzie Hub"
+              class="projetos-imagem"
+            />
+            <h3>Kenzie Hub</h3>
+            <p>
+              Aplicação front-end com autenticação, CRUD de tecnologias e painel
+              interativo. Desenvolvida em React consumindo API externa.
+            </p>
+          </article>
+        </a>
+
+        <!-- PORTFÓLIO BASE -->
+        <a
+          href="https://portifolio-eric-sand.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="projeto-link"
+        >
+          <article class="projetos-card projeto-base">
+            <img
+              src="./img/Captura de tela de 2026-01-31 18-17-34.png"
+              alt="Projeto Portfólio Base"
+              class="projetos-imagem"
+            />
+            <h3>Portfólio Responsivo – Projeto Base</h3>
+            <p>
+              Projeto desenvolvido durante aulas práticas com foco em HTML
+              semântico, responsividade com CSS e organização visual. Serviu como
+              base para evolução do portfólio atual.
+            </p>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contatos" class="contatos">
+      <h2 class="contatos-titulo">Contato</h2>
+
+      <form class="formulario-contato" id="formulario">
+        <div class="grupo-form">
+          <input
+            type="text"
+            name="nome"
+            placeholder="Nome"
+            class="campo-form"
+            required
+          />
+        </div>
+
+        <div class="grupo-form">
+          <textarea
+            name="mensagem"
+            placeholder="Digite sua mensagem"
+            class="text-form"
+            rows="6"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Enviar WhatsApp</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

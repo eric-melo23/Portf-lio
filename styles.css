@@ -1,0 +1,191 @@
+/* =========================
+   RESET + BASE
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--escuro);
+  color: var(--claro);
+  line-height: 1.6;
+}
+
+/* =========================
+   VARIÁVEIS
+========================= */
+
+:root {
+  --primaria: #4f46e5;
+  --secundaria: #7c3aed;
+  --escuro: #0f172a;
+  --mais-escuro: #0a0f1c;
+  --claro: #e2e8f0;
+  --vidro: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================
+   NAVEGAÇÃO
+========================= */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navegacao {
+  background: rgba(37, 57, 105, 0.4);
+  backdrop-filter: blur(5px);
+  padding: 1rem 2rem;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+}
+
+.menu-link {
+  text-decoration: none;
+  color: var(--claro);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu-link:hover {
+  color: var(--primaria);
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.cabecalho {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  
+
+}
+
+.foto-perfil {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primaria);
+  margin-bottom: 1rem;
+  animation: flutuar 4s ease-in-out infinite;
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+
+section {
+  padding: 5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+/* =========================
+   PROJETOS
+========================= */
+
+.projetos-caixa {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.projetos-card {
+  background: var(--vidro);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.5s ease;
+  cursor: pointer;
+}
+
+.projetos-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.projetos-imagem {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.formulario-contato {
+  max-width: 500px;
+  margin: 0 auto;
+ 
+}
+
+.grupo-form {
+  margin-bottom: 1rem;
+}
+
+.campo-form,
+.text-form {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--primaria);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--secundaria);
+}
+
+@keyframes flutuar {
+  0%, 100%{
+    transform: translateY(0);
+  }
+  50%{
+    transform: translateY(-20px);
+  }
+}
+
+.projeto-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
